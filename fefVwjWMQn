@@ -1,0 +1,23 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print(random_number)
+
+if random_number % 2 == 0:
+    print("The random number is even.")
+else:
+    print("The random number is odd.")
+
+random_list = [random.randint(1, 100) for _ in range(10)]
+print(random_list)
+
+average = sum(random_list) / len(random_list)
+print(f"The average of the random list is: {average}")
+
+max_number = max(random_list)
+print(f"The maximum number in the random list is: {max_number}")
+```
